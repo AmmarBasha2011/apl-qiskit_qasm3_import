@@ -1,0 +1,20 @@
+{
+  "name": "qiskit_qasm3_import",
+  "package": "qiskit-qasm3-import",
+  "version": "1.0.0",
+  "title": "مكتبة qiskit_qasm3_import — مكتبة qiskit_qasm3_import للغة APL للغة APL",
+  "description": "مكتبة qiskit_qasm3_import للغة APL. كلمات عربية للغة APL تلف حزمة qiskit_qasm3_import.",
+  "entry": "qiskit_qasm3_import_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qiskit-qasm3-import"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qiskit_qasm3_import"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qiskit_qasm3_import"
+}
