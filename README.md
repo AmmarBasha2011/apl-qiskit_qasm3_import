@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة qiskit_qasm3_import للغة APL
 
 مكتبة qiskit_qasm3_import للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `qiskit_qasm3_import`.
